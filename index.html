@@ -1,26 +1,376 @@
-<!doctype html>
-<html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Buzzi Daehak Menu · 부찌대학 메뉴</title>
-<meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=https://claude.ai/artifact/FSxhsuxWp86W3VZVRqSrdX">
-<script>
-  // 메뉴판 주소가 바뀌면 아래 한 줄만 고치면 됩니다.
-  var MENU = "https://claude.ai/artifact/FSxhsuxWp86W3VZVRqSrdX";
-  location.replace(MENU + location.hash);
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>부찌대학 소문난의정부부대찌개 Menu</title>
+<meta name="description" content="Buzzi Daehak (부찌대학 소문난의정부부대찌개 고대본점): Budae-jjigae, Korean army stew, 2 minutes from Korea University main gate, Seoul. Menu in English, 中文, 日本語, 한국어. Free refills of rice, ramen and side dishes for dine-in. Since 2013.">
+<meta property="og:title" content="Buzzi Daehak · Budae-jjigae (Korean Army Stew) · Korea University">
+<meta property="og:description" content="Korean army stew in front of Korea University main gate since 2013. English · 中文 · 日本語 menu.">
+<meta property="og:image" content="https://menu.buzzi.kr/table.jpg">
+<meta property="og:url" content="https://menu.buzzi.kr/">
+<link rel="canonical" href="https://menu.buzzi.kr/">
+<link rel="icon" href="table.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant",
+ "name":"부찌대학 소문난의정부부대찌개 고대본점",
+ "alternateName":["Buzzi Daehak","Somunnan Uijeongbu Budae-jjigae Korea University","부찌대학"],
+ "description":"Budae-jjigae (Korean army stew) restaurant 2 minutes from Korea University main gate, Seoul. Vegetable broth, house-aged kimchi, free refills of rice, ramen and side dishes for dine-in. Since 2013.",
+ "servesCuisine":["Korean","Budae-jjigae","Korean Army Stew"],
+ "foundingDate":"2013",
+ "priceRange":"₩12,000–₩16,000",
+ "address":{"@type":"PostalAddress","streetAddress":"안암로22길 5 1층","addressLocality":"동대문구","addressRegion":"서울","postalCode":"02841","addressCountry":"KR"},
+ "telephone":"+82-2-925-3343",
+ "openingHoursSpecification":[
+  {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"20:00"},
+  {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"16:00"}],
+ "sameAs":["https://www.instagram.com/buzzi_daehak","https://blog.naver.com/buzzi_daehak"],
+ "hasMenu":{"@type":"Menu","hasMenuSection":{"@type":"MenuSection","name":"Budae-jjigae","hasMenuItem":[
+  {"@type":"MenuItem","name":"Original Uijeongbu Budae-jjigae","offers":{"@type":"Offer","price":"12000","priceCurrency":"KRW"}},
+  {"@type":"MenuItem","name":"Special Budae-jjigae","offers":{"@type":"Offer","price":"16000","priceCurrency":"KRW"}},
+  {"@type":"MenuItem","name":"Healthy Sundubu Budae-jjigae","offers":{"@type":"Offer","price":"13000","priceCurrency":"KRW"}},
+  {"@type":"MenuItem","name":"Savory Cheese Budae-jjigae","offers":{"@type":"Offer","price":"14000","priceCurrency":"KRW"}}]}}}
 </script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Gothic+A1:wght@400;600;800&display=swap">
 <style>
-  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#FBF5EA;color:#2A1811;font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;text-align:center;padding:24px}
-  a{display:inline-block;margin-top:16px;padding:14px 22px;background:#C4122F;color:#fff;border-radius:12px;text-decoration:none;font-weight:700}
+/* Layout: one phone-width column; loud red hero states the offer, everything below is quiet cream cards. */
+:root{
+  --bg:#FBF5EA; --surface:#FFFDF8; --fg:#2A1811; --muted:#75615A; --line:#E6DAC8;
+  --accent:#C4122F; --on-accent:#FFF8EE; --soft:#F6E3DC; --ink:#2A1811; --on-ink:#FBF5EA;
+  --display:"Bagel Fat One","Gothic A1","Hiragino Sans","Yu Gothic","PingFang SC","Microsoft YaHei",sans-serif;
+  --body:"Gothic A1","Apple SD Gothic Neo","Hiragino Sans","Yu Gothic","PingFang SC","Microsoft YaHei","Malgun Gothic",sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#1C120E; --surface:#281A14; --fg:#F6ECDD; --muted:#B9A69A; --line:#44312A;
+  --accent:#E8374F; --on-accent:#FFF8EE; --soft:#43201F; --ink:#F6ECDD; --on-ink:#1C120E; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#1C120E; --surface:#281A14; --fg:#F6ECDD; --muted:#B9A69A; --line:#44312A;
+  --accent:#E8374F; --on-accent:#FFF8EE; --soft:#43201F; --ink:#F6ECDD; --on-ink:#1C120E; color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6}
+.wrap{max-width:560px;margin:0 auto;padding-inline:18px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{text-wrap:balance}
+
+header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:16px;flex-wrap:wrap}
+.brand{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.brand b{font-family:var(--display);font-weight:400;font-size:19px;color:var(--accent)}
+.brand span{font-size:11px;color:var(--muted);letter-spacing:.04em}
+.langs{display:flex;gap:4px}
+.langs{flex-wrap:wrap}
+.langs button{padding:8px 10px;border-radius:10px;font-weight:600;font-size:14px}
+.langs button[aria-pressed="true"]{background:var(--ink);color:var(--on-ink)}
+
+.hero{background:var(--accent);color:var(--on-accent);border-radius:22px;padding:26px 22px 22px;display:flex;flex-direction:column;gap:14px}
+.hero .eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(34px,10vw,46px);line-height:1.08}
+:root[lang="ja"] .hero h1,:root[lang="zh"] .hero h1{font-weight:900;font-size:clamp(30px,8.6vw,40px);line-height:1.2}
+.hero p{font-size:15px;line-height:1.6}
+.facts{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.facts li{border:1.5px solid var(--on-accent);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
+
+nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:18px}
+nav.tabs .wrap{display:flex}
+nav.tabs button{flex:1;padding:14px 4px;font-weight:800;font-size:14px;border-bottom:3px solid transparent;color:var(--muted)}
+nav.tabs button[aria-selected="true"]{color:var(--accent);border-color:var(--accent)}
+
+main{padding-block:22px 40px;display:flex;flex-direction:column;gap:22px}
+.sec-title{font-family:var(--display);font-weight:400;font-size:28px;line-height:1.15}
+:root[lang="ja"] .sec-title,:root[lang="zh"] .sec-title{font-weight:900;font-size:25px}
+.lead{color:var(--muted);font-size:15px}
+
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.chips button{white-space:nowrap;padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);font-size:14px;font-weight:600;background:var(--surface)}
+.chips button[aria-pressed="true"]{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
+
+.list{display:flex;flex-direction:column;gap:18px}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.photo{aspect-ratio:4/3;max-width:100%;background:repeating-linear-gradient(135deg,var(--soft) 0 14px,var(--surface) 14px 28px);display:flex;align-items:flex-end;padding:12px}
+.photo span{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:3px 9px;font-size:12px;color:var(--muted)}
+.shot{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero img{display:block;width:calc(100% + 44px);max-width:none;margin:-26px -22px 4px;aspect-ratio:16/10;object-fit:cover;border-radius:22px 22px 0 0}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px}
+.head{display:flex;gap:10px;align-items:flex-start}
+.no{font-variant-numeric:tabular-nums;font-weight:800;font-size:13px;color:var(--accent);background:var(--soft);border-radius:7px;padding:3px 8px;margin-top:3px}
+.head div{min-width:0}
+.name{font-size:20px;font-weight:800;line-height:1.25}
+.ko{font-size:14px;color:var(--muted)}
+.ico{width:22px;height:22px;vertical-align:-5px}
+.rec{display:inline-block;font-size:12px;font-weight:800;color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
+.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price b{font-size:24px;font-weight:800;font-variant-numeric:tabular-nums}
+.price span{font-size:14px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tags small{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);width:100%}
+.tag{font-size:13px;font-weight:600;border-radius:8px;padding:3px 9px;background:var(--soft)}
+.spice{font-size:13px;font-weight:600;border:1.5px solid var(--line);border-radius:8px;padding:2px 9px}
+.spice i{font-style:normal;color:var(--accent);letter-spacing:2px}
+.cta{align-self:stretch;background:var(--ink);color:var(--on-ink);border-radius:12px;padding:12px;font-weight:800;font-size:15px}
+.linkbtn{display:block;text-align:center;text-decoration:none;background:var(--accent);color:var(--on-accent)}
+.cta.red{background:var(--accent);color:var(--on-accent)}
+
+.free{background:var(--soft);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.duo img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px}
+.freeimg{display:block;width:100%;border-radius:12px}
+.free h3{font-size:18px;font-weight:800}
+.free ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.free li{display:flex;flex-direction:column}
+.free li b{font-weight:800}
+.free li span{font-size:14px;color:var(--muted)}
+.note{font-size:14px;color:var(--muted);border-left:3px solid var(--line);padding-left:12px}
+
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start}
+.steps li::before{content:counter(s);font-family:var(--display);font-size:22px;width:40px;height:40px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center}
+.steps b{display:block;font-weight:800;font-size:17px}
+.steps span{font-size:15px;color:var(--muted)}
+.info{display:flex;flex-direction:column}
+.info section{padding-block:16px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.info h3{font-size:17px;font-weight:800}
+.info p{font-size:15px}
+.addr{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.addr code{font-family:var(--body);font-size:15px;font-weight:600;user-select:all}
+.addr button{border:1.5px solid var(--ink);border-radius:9px;padding:6px 12px;font-size:13px;font-weight:800}
+a{color:var(--accent);font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td{padding:6px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:800;padding-right:12px;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding-block:20px 30px;font-size:13px;color:var(--muted)}
+
+.sheet{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column;padding:calc(18px + env(safe-area-inset-top,0px)) 20px calc(22px + env(safe-area-inset-bottom,0px));gap:18px;overflow-y:auto}
+.sheet .close{align-self:flex-end;border:1.5px solid var(--line);border-radius:10px;padding:8px 14px;font-weight:800}
+.sheet .hint{font-size:15px;color:var(--muted)}
+.say{flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px;background:var(--surface);border:3px solid var(--accent);border-radius:22px;padding:24px 20px;text-align:center}
+.say .big{font-size:clamp(30px,9vw,44px);font-weight:800;line-height:1.3;word-break:keep-all}
+.say .sub{font-size:14px;color:var(--muted)}
+.qty{display:flex;align-items:center;justify-content:center;gap:18px}
+.qty button{width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--on-ink);font-size:26px;font-weight:800}
+.qty output{font-size:26px;font-weight:800;min-width:2ch;text-align:center;font-variant-numeric:tabular-nums}
+.pick{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.pick button{padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);font-weight:800;background:var(--surface)}
+.pick button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 </style>
-</head>
-<body>
-<div>
-  <p>부찌대학 소문난의정부부대찌개 고대본점</p>
-  <p>Opening the menu… 메뉴판을 여는 중입니다.</p>
-  <a href="https://claude.ai/artifact/FSxhsuxWp86W3VZVRqSrdX">Open menu · 메뉴 열기</a>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><b>부찌대학 소문난의정부부대찌개</b><span>BUZZI DAEHAK · BUDAE-JJIGAE (KOREAN ARMY STEW) · SINCE 2013</span></div>
+    <div class="langs" role="group" aria-label="Language">
+      <button id="lang-en" data-lang="en">English</button>
+      <button id="lang-zh" data-lang="zh">中文</button>
+      <button id="lang-ja" data-lang="ja">日本語</button>
+      <button id="lang-ko" data-lang="ko">한국어</button>
+    </div>
+  </header>
+  <section class="hero" id="hero"></section>
 </div>
-</body>
-</html>
+<nav class="tabs"><div class="wrap" role="tablist" id="tabs"></div></nav>
+<div class="wrap">
+  <main id="main"></main>
+  <footer id="foot"></footer>
+</div>
+<div class="sheet" id="sheet" hidden></div>
+
+<script>
+// Every string: [English, 日本語, 中文, 한국어]
+const L = ['en','ja','zh','ko'];
+const T = {
+  eyebrow:['Buzzi Daehak · Budae-jjigae (Korean Army Stew) · Since 2013','Buzzi Daehak · プデチゲ（韓国の部隊鍋）· 2013年創業','Buzzi Daehak · 部队锅（Budae-jjigae）· 始于2013年','부찌대학 · 부대찌개 · 고려대 정문 앞 · Since 2013'],
+  h1:['The Korean stew the world is talking about.','世界が夢中の、韓国のチゲ。','全世界都在追的韩式部队锅。','세계가 찾는 한국의 찌개, 부대찌개.'],
+  heroP:['Ham, sausage, tofu, kimchi and ramen in a spicy, clean-tasting broth, cooked over a strong flame. Born in Uijeongbu, served in front of Korea University since 2013. Spicy fans welcome. Rice, ramen and side dishes are free to refill.','ハム、ソーセージ、豆腐、キムチ、ラーメンを辛くてすっきりしたスープで強火で煮込む韓国の鍋料理。議政府生まれ、高麗大学正門前で2013年から。辛いもの好きの方も満足。ごはん・ラーメン・おかずはおかわり自由です。','火腿、香肠、豆腐、泡菜和拉面，在辣而清爽的汤底里大火煮成。源自议政府，2013年起在高丽大学正门前。能吃辣的朋友一定会喜欢。米饭、拉面、小菜免费续加。','햄, 소시지, 두부, 김치, 라면을 얼큰하고 개운한 국물에 센 불로 끓여낸 한국의 찌개. 의정부에서 시작해 2013년부터 고려대 정문 앞에서 끓이고 있습니다. 매운 음식 좋아하시면 더 반갑습니다. 밥·라면·반찬은 무한리필입니다.'],
+  f1:['Spicy & clean','辛くてすっきり','辣而清爽','얼큰하고 개운한'],
+  f2:['Free refills','おかわり無料','免费续加','무한리필'],
+  f3:['Korea Univ. main gate, 2 min','高麗大正門から2分','高丽大正门2分钟','고대 정문 2분'],
+  tabMenu:['Menu','メニュー','菜单','메뉴'], tabEat:['How to eat','食べ方','吃法','먹는 법'], tabOrder:['How to order','ご注文方法','点餐方式','주문 방법'], tabVisit:['Visit us','店舗案内','门店信息','매장 안내'],
+  menuLead:['New to budae-jjigae? Start with No. 1. Everything on this page can be ordered for one person.','はじめての方は1番がおすすめ。すべて一人前から注文できます。','第一次吃部队锅？推荐从1号开始。所有菜品均可一人份起点。','부대찌개가 처음이라면 1번부터 드셔보세요. 모든 메뉴는 1인분부터 주문할 수 있습니다.'],
+  all:['All','すべて','全部','전체'], cStew:['Budae-jjigae','プデチゲ','部队锅','부대찌개'], cPlate:['Rice plates & sides','定食・サイド','盖饭与小食','식사·사이드'], cHome:['Take home','お持ち帰り','外带','포장·밀키트'],
+  rec:['Recommended','おすすめ','推荐','추천'], per:['per person · rice, ramen & sides included','一人前 · ごはん・ラーメン・おかず付き','每人 · 含米饭、拉面、小菜','1인분 · 밥·라면·반찬 포함'],
+  per200:['200 g','200g','200克','200g'],
+  perPlate:['per plate','一皿','每份','1접시'], perPack:['delivery only','デリバリー専用','仅限外卖','배달 전용'], perShip:['nationwide shipping','韓国内配送','韩国境内配送','전국 택배'],
+  askPrice:['See kiosk for price','価格はキオスクで','价格请见点餐机','가격은 키오스크에서 확인'],
+  contains:['Contains (confirmed)','含まれるもの（確認済み）','含有（已确认）','들어간 재료 (확인된 것)'],
+  pork:['Pork','豚肉','猪肉','돼지고기'], beef:['Beef','牛肉','牛肉','소고기'], soy:['Soybean','大豆','大豆','대두'], wheat:['Wheat','小麦','小麦','밀'], cheese:['Cheese (dairy)','チーズ（乳製品）','芝士（乳制品）','치즈(유제품)'], egg:['Egg','卵','鸡蛋','달걀'], milk:['Milk','乳','牛奶','우유'],
+  spice:['Spice','辛さ','辣度','맵기'], mild:['Not spicy','辛くない','不辣','안 매움'],
+  show:['Show this to staff','スタッフに見せる','给店员看','직원에게 보여주기'],
+  iconNote:['Tags show confirmed ingredients, not a complete list. Our stews always contain pork and beef and cannot be made without them. Our kimchi is made without fish sauce.','表示は確認済みの材料で、すべての原材料ではありません。チゲには必ず豚肉と牛肉が入り、抜くことはできません。当店のキムチは魚醤不使用です。','标签仅显示已确认的食材，并非完整配料表。部队锅必含猪肉和牛肉，无法去除。本店泡菜不含鱼露。','표시는 확인된 재료이며 전체 원재료 목록이 아닙니다. 부대찌개에는 돼지고기와 소고기가 꼭 들어가며 빼고 조리할 수 없습니다. 김치는 젓갈 없이 담급니다.'],
+  freeT:['Free refills, all self-service','おかわり無料・すべてセルフ','免费续加，全部自助','무한리필, 전부 셀프'],
+  freeBtn:['Ask for a refill','おかわりを頼む','我要续加','리필 요청하기'],
+  r1:['Rice','ごはん','米饭','밥'], r1d:['Self-service from the start. Take a little or a lot','最初からセルフ。少なめでも多めでもご自由に','从一开始就自助，多少随意','처음부터 셀프. 드실 만큼만 담으세요'],
+  r2:['Ramen noodles','ラーメン','拉面','라면사리'], r2d:['Self-service. Stocked around the dining room','セルフサービス。店内各所にあります','自助取用，店内多处备有','셀프. 홀 곳곳에 비치되어 있습니다'],
+  r5:['Broth','スープ','高汤','육수'], r5d:['Self-service. On your table','セルフサービス。テーブルにあります','自助添加，就在桌上','셀프. 테이블에 비치되어 있습니다'],
+  selfNote:['Staff bring your stew and first side dishes. Everything after that is self-service, as many times as you like.','チゲと最初のおかずはスタッフがお持ちします。その後はすべてセルフで、何度でもどうぞ。','部队锅和第一份小菜由店员送上，之后全部自助，次数不限。','찌개와 첫 반찬은 직원이 가져다 드립니다. 그다음부터는 전부 셀프, 몇 번이든 됩니다.'],
+  r3:['Perilla-oil roasted seaweed','えごま油の焼きのり','紫苏油烤海苔','들기름 김구이'], r3d:['Self-service. Roasted in-house every morning and afternoon','セルフ。毎日午前・午後に店で焼いています','自助取用。每天上午、下午店内现烤','셀프. 매일 오전·오후 매장에서 직접 굽습니다'],
+  r4:['Side dishes','おかず','小菜','반찬'], r4d:['We bring the first round to your table. Refills are self-service','最初はスタッフがお持ちします。おかわりはセルフ','第一份由店员送上，续加请自助','처음에는 직원이 가져다 드립니다. 추가는 셀프'],
+  eatLead:['Your stew comes out of the kitchen fully cooked, ramen included. No waiting at the table.','チゲはラーメンまで厨房で仕上げてお出しします。テーブルで待つ必要はありません。','部队锅连拉面一起在厨房煮好后上桌，不用在桌上等。','찌개는 주방에서 라면까지 다 끓여서 나옵니다. 테이블에서 기다리실 필요가 없습니다.'],
+  s1:['Eat right away','届いたらすぐ食べる','上桌即可开吃','나오면 바로 드세요'], s1d:['We cook it over a strong flame in the kitchen. That high heat is part of the flavour. Start with the noodles while they are firm.','厨房の強火で一気に仕上げます。この火力もおいしさの理由です。麺がのびないうちにどうぞ。','厨房用大火一次煮好，火候也是美味的秘诀。趁面还劲道先吃面。','주방에서 센 불로 끓여 냅니다. 이 센 불이 맛의 비결입니다. 면이 불기 전에 라면부터 드세요.'],
+  s2:['Help yourself to rice','ごはんはセルフで','米饭请自取','밥은 처음부터 셀프'], s2d:['Staff bring your stew and side dishes. Rice is self-service from the start, so take as much as you want.','チゲとおかずはスタッフがお持ちします。ごはんは最初からセルフなので、好きな量をどうぞ。','部队锅和小菜由店员送上。米饭从一开始就自助，想吃多少盛多少。','찌개와 반찬은 직원이 가져다 드립니다. 밥은 처음부터 셀프라서 드실 만큼 담아 오시면 됩니다.'],
+  s3:['Wrap rice in seaweed','のりでごはんを巻く','用海苔包饭','김에 밥 싸 먹기'], s3d:['Put rice and a piece of ham on the roasted seaweed. This is how students here eat it.','焼きのりにごはんとハムをのせて。ここの学生の定番です。','在烤海苔上放米饭和火腿，这是本校学生的经典吃法。','구운 김에 밥과 햄을 올려 드세요. 이곳 학생들이 먹는 방식입니다.'],
+  s4:['Refill anything yourself','おかわりは全部セルフ','续加全部自助','추가는 전부 셀프'], s4d:['Ramen, rice, seaweed and side dishes are all self-service around the dining room. Extra broth is on your table: pour some in when you add ramen.','ラーメン・ごはん・のり・おかずは店内でセルフ。追加用のスープはテーブルにあります。ラーメンを足すときに注いでください。','拉面、米饭、海苔、小菜都在店内自助取用。桌上备有高汤，加面时请自己添加。','라면, 밥, 김, 반찬 모두 홀에서 셀프로 가져다 드시면 됩니다. 육수는 테이블에 있으니 라면 넣을 때 부어주세요.'],
+  tip:['Want it hotter? Ask for Cheongyang chili.','もっと辛くしたい方は、青陽唐辛子を頼んでください。','想更辣？可以向店员要青阳辣椒。','더 얼큰하게 드시려면 청양고추를 요청하세요.'],
+  o1:['Order at the kiosk','キオスクで注文','用点餐机下单','키오스크에서 주문'], o1d:['Choose your menu and pay at the kiosk inside the restaurant.','店内のキオスクでメニューを選び、お支払いください。','在店内点餐机选择菜品并付款。','매장 안 키오스크에서 메뉴를 고르고 결제합니다.'],
+  o2:['Kiosk busy? Go to the counter','混んでいたらカウンターへ','点餐机排队？请到柜台','키오스크가 밀리면 카운터로'],
+  o2d:['Staff will take your order at the counter. Open a menu on this page and tap "Show this to staff".','スタッフがカウンターでご注文を伺います。このページで「スタッフに見せる」を押してください。','店员会在柜台为您点餐。在本页点击“给店员看”即可。','카운터에서 직원이 주문을 받습니다. 이 페이지에서 메뉴를 열고 "직원에게 보여주기"를 누르세요.'],
+  o3:['One person is fine','お一人様から','一人份起','1인분도 됩니다'], o3d:['You can order a single serving. No minimum.','一人前から注文できます。','可以只点一人份，无最低消费。','1인분만 주문하셔도 됩니다. 최소 주문 없습니다.'],
+  o4:['Refills are for dine-in only','おかわりは店内のみ','续加仅限堂食','리필은 홀 식사만'], o4d:['Free refills are not included with takeout or delivery.','テイクアウト・デリバリーにはおかわりは付きません。','外带和外卖不含免费续加。','포장과 배달에는 무한리필이 포함되지 않습니다.'],
+  o5:['Takeout','テイクアウト','外带','포장'], o5d:['Pick up at the restaurant and get ₩2,000 off.','店頭受け取りで2,000ウォン引き。','到店自取立减2,000韩元。','매장에서 직접 찾아가시면 2,000원 할인됩니다.'],
+  hours:['Hours','営業時間','营业时间','영업시간'],
+  d1:['Mon–Fri','月〜金','周一至周五','월~금'], d2:['Sat','土','周六','토'], d3:['Sun','日','周日','일'],
+  sun:['Closed (weekly day off). No delivery or takeout.','定休日。デリバリー・テイクアウトもお休みです。','每周固定休息，外卖和外带也暂停。','정기 휴무. 배달·포장도 쉽니다.'],
+  noBreak:['No break time.','休憩時間なし。','无午休时间。','브레이크 타임 없음.'],
+  addr:['Address','住所','地址','주소'], copy:['Copy','コピー','复制','복사'], copied:['Copied','コピーしました','已复制','복사됨'],
+  addrEn:['1F, 5 Anam-ro 22-gil, Dongdaemun-gu, Seoul','ソウル市東大門区 安岩路22ギル5 1階','首尔市东大门区安岩路22街5号 1层','서울시 동대문구 안암로 22길 5 1층'],
+  map:['Open in Naver Map','Naver Mapで開く','在Naver地图中打开','네이버 지도에서 열기'],
+  baemin:['Order delivery on Baemin','配達の民族（Baemin）で注文','在“外卖的民族”下单','배달의민족에서 주문하기'],
+  store:['Buy on Naver Smart Store','NAVERスマートストアで購入','在Naver Smart Store购买','스마트스토어에서 구매하기'],
+  gmap:['Open in Google Maps','Google マップで開く','在Google地图中打开','구글 지도에서 열기'],
+  way:['Getting here','アクセス','交通','오시는 길'],
+  w1:['2 minutes on foot from Korea University main gate.','高麗大学正門から徒歩2分。','距高丽大学正门步行2分钟。','고려대학교 정문에서 걸어서 2분.'],
+  w2:['Subway Line 6, Korea Univ. Station, Exit 6: 2 minutes.','地下鉄6号線 高麗大駅 6番出口から2分。','地铁6号线高丽大站6号出口，步行2分钟。','6호선 고려대역 6번 출구에서 2분.'],
+  w3:['Bus stop: Korea University (고려대학교앞).','バス停：高麗大学前（고려대학교앞）。','公交站：高丽大学前（고려대학교앞）。','버스 정류장: 고려대학교앞.'],
+  w4:['No car park. Use the Korea University car park; we cover ₩2,000 per car.','駐車場なし。高麗大学の駐車場をご利用ください。1台2,000ウォン補助。','本店无停车场，请使用高丽大学停车场，每车补贴2,000韩元。','주차장은 없습니다. 고려대학교 주차장을 이용하시면 차량당 2,000원을 지원합니다.'],
+  foot:['Translations are provided as a guide. Please ask staff if anything is unclear.','翻訳は参考用です。ご不明な点はスタッフにお尋ねください。','译文仅供参考，如有疑问请咨询店员。','번역은 참고용입니다. 궁금한 점은 직원에게 물어보세요.'],
+  hint:['Show this screen to staff. It says your order in Korean.','この画面をスタッフに見せてください。韓国語でご注文が書かれています。','请把这个画面给店员看，上面用韩语写着您的订单。','이 화면을 직원에게 보여주세요. 주문 내용이 한국어로 적혀 있습니다.'],
+  hintRefill:['Choose what you want, then show this screen to staff.','欲しいものを選んで、スタッフに見せてください。','选择需要的项目，然后给店员看。','필요한 것을 고른 뒤 직원에게 보여주세요.'],
+  close:['Close','閉じる','关闭','닫기'], photo:['Photo coming soon','写真準備中','照片准备中','사진 준비 중'],
+};
+const MENU = [
+ {id:1,cat:'stew',badge:['<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2.5c-1.2 1.2 1.2 2.2 0 3.6M12 1.5c-1.2 1.2 1.2 2.2 0 3.6M16 2.5c-1.2 1.2 1.2 2.2 0 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M1.5 12h3M19.5 12h3" stroke="#8b8f94" stroke-width="2.2" stroke-linecap="round"/><path d="M4 10.5h16v4.5a5.5 5.5 0 0 1-5.5 5.5h-5A5.5 5.5 0 0 1 4 15z" fill="#8b8f94"/><ellipse cx="12" cy="10.5" rx="8" ry="2.8" fill="var(--accent)"/><circle cx="9" cy="10.2" r="1" fill="#ffd9a8"/><circle cx="14.5" cy="11" r="1" fill="#ffd9a8"/></svg>',['The original','元祖の味','正宗原味','정통']],img:'pot.jpg',ko:'정통 의정부부대찌개',price:'₩12,000',unit:'per',spice:2,has:['pork','beef','soy','wheat'],
+  n:['Original Uijeongbu Budae-jjigae','元祖 議政府プデチゲ','正宗议政府部队锅','정통 의정부부대찌개'],
+  d:['Korean army stew: two kinds of ham, sausage, minced beef, tofu, rice cake, glass noodles, bean sprouts and house-aged kimchi in a light vegetable broth.','韓国の「部隊鍋」。2種のハム、ソーセージ、牛ひき肉、豆腐、餅、春雨、豆もやし、自家熟成キムチを、あっさりした野菜だしで。','韩式部队锅：两种火腿、香肠、牛肉末、豆腐、年糕、粉丝、黄豆芽和自家熟成泡菜，配清爽的蔬菜高汤。','햄 두 가지, 소시지, 소고기 다짐육, 두부, 떡, 당면, 콩나물, 직접 담가 숙성한 찌개김치를 담백한 채소 육수에 끓입니다.']},
+ {id:2,cat:'stew',badge:['👍',["Owner's pick",'店主おすすめ','老板推荐','사장님 추천']],img:'special.jpg',ko:'스페셜부대찌개',price:'₩16,000',unit:'per',spice:2,has:['pork','beef','soy','wheat'],
+  n:['Special Budae-jjigae','スペシャルプデチゲ','特级部队锅','스페셜부대찌개'],
+  d:['Everything in the Original, plus frankfurter, large dumplings, salami, bacon and smoked sausage.','元祖の具に、フランクフルト、大きな餃子、サラミ、ベーコン、スモークソーセージを追加。','在正宗款基础上，加法兰克福香肠、大饺子、萨拉米、培根和烟熏香肠。','정통 구성에 프랑크소시지, 왕만두, 살라미, 베이컨, 스모크소시지가 더해집니다.']},
+ {id:3,cat:'stew',badge:['🌿',['Lighter choice','ヘルシー','清爽健康','건강한 선택']],img:'sundubu.jpg',ko:'건강한 순두부부대찌개',price:'₩13,000',unit:'per',spice:1,has:['pork','beef','soy'],
+  n:['Healthy Sundubu Budae-jjigae (Soft Tofu)','ヘルシー スンドゥブ プデチゲ（おぼろ豆腐）','健康嫩豆腐部队锅','건강한 순두부부대찌개'],
+  d:['Budae-jjigae with silky soft tofu. Smoother and milder than the Original.','なめらかなスンドゥブ（おぼろ豆腐）入りのプデチゲ。元祖よりまろやかです。','加入滑嫩豆腐的部队锅，比正宗款更柔和。','부드러운 순두부를 넣은 부대찌개. 정통보다 순하고 부드럽습니다.']},
+ {id:4,cat:'stew',badge:['🧀',['Extra cheesy','チーズたっぷり','芝士满满','치즈 듬뿍']],img:'cheese.jpg',ko:'고소한 치즈부대찌개',price:'₩14,000',unit:'per',spice:2,has:['pork','beef','soy','wheat','cheese'],
+  n:['Savory Cheese Budae-jjigae','まろやかチーズ プデチゲ','香醇芝士部队锅','고소한 치즈부대찌개'],
+  d:['Budae-jjigae topped with cheddar and mozzarella that melt into the broth.','チェダーとモッツァレラをのせたプデチゲ。チーズがスープに溶けてまろやかになります。','铺上切达和马苏里拉芝士的部队锅，芝士融进汤里，口感更柔滑。','체다와 모짜렐라 치즈를 올린 부대찌개. 치즈가 국물에 녹아 부드러워집니다.']},
+ {id:5,cat:'plate',img:'jeyuk.jpg',ko:'한돈 제육볶음',price:'₩12,000',unit:'per200',spice:2,has:['pork'],
+  n:['Spicy Stir-fried Korean Pork (Jeyuk-bokkeum)','韓国産豚肉のピリ辛炒め（チェユクポックム）','辣炒韩国猪肉','국내산 한돈 제육볶음'],
+  d:['Antibiotic-free Handon (Korean-raised pork) shoulder, never frozen, stir-fried in a chili-flake seasoning. Clean finish, not heavy.','無抗生物質の韓国産豚「ハンドン」の冷蔵肩肉を、粉唐辛子ベースのたれで炒めました。後味すっきり。','选用无抗生素的韩国国产猪肉（韩豚）冷鲜前腿肉，用辣椒粉调味翻炒，口感清爽不腻。','무항생제 국내산 한돈 냉장 앞다리살을 고춧가루 양념으로 볶았습니다. 텁텁하지 않고 깔끔합니다.']},
+ {id:6,cat:'plate',img:'eggroll.jpg',ko:'치즈계란말이',price:'₩12,000',unit:'perPlate',spice:0,has:['egg','cheese'],
+  n:['Cheese Rolled Omelette','チーズ入り卵焼き','芝士鸡蛋卷','치즈계란말이'],
+  d:['Soft rolled omelette with vegetables, mozzarella and cheddar. A mild side that goes well with spicy stew.','野菜とモッツァレラ、チェダーを巻いた卵焼き。辛いチゲによく合う、やさしい味のサイドです。','卷入蔬菜、马苏里拉和切达芝士的鸡蛋卷，口味温和，很适合配辣锅。','채소와 모짜렐라, 체다치즈를 넣어 부드럽게 만 계란말이. 얼큰한 찌개와 잘 어울리는 순한 사이드입니다.']},
+ {id:7,cat:'home',link:'https://s.baemin.com/an5.5k0f6',nolocal:1,linkLabel:'baemin',vid:'cooked.mp4',poster:'cooked-poster.jpg',ko:'배민 배달맛집 부대찌개',price:null,unit:'perPack',spice:2,has:['pork','beef','soy','wheat'],
+  n:['Budae-jjigae Delivery (Baemin)','プデチゲ デリバリー（Baemin）','部队锅外卖（外卖的民族）','배민 배달맛집 부대찌개'],
+  d:['Delivery only. Arrives fully cooked in a yellow insulated bag, still hot when you open it.','デリバリー専用。調理済みを黄色い保温バッグでお届け。開けたときも熱々です。','仅限外卖。煮好后装在黄色保温袋里送达，打开时依然热腾腾。','배달 전용. 다 끓여서 노란 보온가방에 담아 보내드리니 열었을 때도 따뜻합니다.']},
+ {id:8,cat:'home',link:'https://naver.me/5sm5Gg4k',nolocal:1,linkLabel:'store',vid:'kit.mp4',poster:'kit-poster.jpg',ko:'비조리 부대찌개 밀키트',price:null,unit:'perShip',spice:2,has:['pork','beef','soy','wheat'],
+  n:['Budae-jjigae Meal Kit','プデチゲ ミールキット','部队锅料理包','부대찌개 밀키트 (비조리)'],
+  d:['Everything in one pack. Pour into a pot and boil. Comes with our roasted seaweed. Shipping within Korea.','すべてワンパック。鍋にあけて煮るだけ。焼きのり付き。韓国内配送可。','所有食材一包装好，倒进锅里煮开即可。附烤海苔，可韩国境内配送。','모든 재료가 원팩입니다. 냄비에 붓고 끓이면 됩니다. 직접 구운 김 동봉, 전국 택배.']},
+];
+const REFILL = [['r1','밥'],['r2','라면',1],['r5','육수',1],['r3','김'],['r4','반찬']]; // 3rd value: self-service, not asked of staff
+
+let lang='en', tab='menu', cat='all';
+// default language: saved choice > phone language (zh/ja/ko) > English
+(function(){ const nl=(navigator.language||'').toLowerCase(); if(nl.startsWith('zh')) lang='zh'; else if(nl.startsWith('ja')) lang='ja'; else if(nl.startsWith('ko')) lang='ko'; })();
+try{ const s=localStorage.getItem('lang'); if(L.includes(s)) lang=s }catch(e){}
+function readHash(){ const h=location.hash.slice(1); // #en / #ja / #zh open that language (QR codes); #menu etc open a tab
+  if(L.includes(h)){ lang=h; return true } if(['menu','eat','order','visit'].includes(h)){ tab=h; return true } return false }
+readHash();
+addEventListener('hashchange',()=>{ if(readHash()) render() });
+const t=k=>T[k][L.indexOf(lang)], tr=a=>a[L.indexOf(lang)], $=id=>document.getElementById(id);
+
+function render(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll('.langs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
+  $('hero').innerHTML=`<img src="table.jpg" alt=""><span class="eyebrow">${t('eyebrow')}</span><h1>${t('h1')}</h1><p>${t('heroP')}</p>
+    <ul class="facts"><li>${t('f1')}</li><li>${t('f2')}</li><li>${t('f3')}</li></ul>`;
+  $('tabs').innerHTML=[['menu','tabMenu'],['eat','tabEat'],['order','tabOrder'],['visit','tabVisit']]
+    .map(([k,l])=>`<button role="tab" id="tab-${k}" data-tab="${k}" aria-selected="${tab===k}">${t(l)}</button>`).join('');
+  $('main').innerHTML=({menu:vMenu,eat:vEat,order:vOrder,visit:vVisit})[tab]();
+  $('foot').textContent=t('foot');
+}
+function spice(n){ return n? `<span class="spice">${t('spice')} <i>${'●'.repeat(n)}${'○'.repeat(3-n)}</i></span>` : `<span class="spice">${t('mild')}</span>` }
+function card(m){
+  return `<article class="item">
+    ${m.vid?`<video class="shot" src="${m.vid}" poster="${m.poster}" autoplay muted loop playsinline preload="metadata"></video>`:m.img?`<img class="shot" src="${m.img}" alt="${tr(m.n)}">`:`<div class="photo"><span>${t('photo')}</span></div>`}
+    <div class="body">
+      <div class="head"><span class="no">${String(m.id).padStart(2,'0')}</span><div>
+        ${m.badge?`<span class="rec">${m.badge[0]} ${tr(m.badge[1])}</span>`:''}
+        <h3 class="name">${m.icon?m.icon+' ':''}${tr(m.n)}</h3>${lang==='ko'?'':`<div class="ko" lang="ko">${m.ko}</div>`}</div></div>
+      ${m.nolocal&&!m.price?`<div class="price"><span>${t(m.unit)}</span></div>`:`<div class="price">${m.price?`<b>${m.price}</b>`:`<b style="font-size:17px">${t('askPrice')}</b>`}<span>${t(m.unit)}</span></div>`}
+      <p>${tr(m.d)}</p>
+      <div class="tags"><small>${t('contains')}</small>${m.has.map(h=>`<span class="tag">${t(h)}</span>`).join('')}${spice(m.spice)}</div>
+      ${m.link?`<a class="cta linkbtn" href="${m.link}" target="_blank" rel="noopener">${t(m.linkLabel)}</a>`:''}
+      ${m.nolocal?'':`<button class="cta" data-order="${m.id}">${t('show')}</button>`}
+    </div></article>`;
+}
+function freeBox(){
+  return `<section class="free"><img class="freeimg" src="sides.jpg" alt=""><h3>${t('freeT')}</h3><ul>${REFILL.map(([k])=>`<li><b>${t(k)}</b><span>${t(k+'d')}</span></li>`).join('')}</ul>
+    <p>${t('selfNote')}</p></section>`;
+}
+function vMenu(){
+  const cats=[['all','all'],['stew','cStew'],['plate','cPlate'],['home','cHome']];
+  const items=MENU.filter(m=>cat==='all'||m.cat===cat);
+  return `<h2 class="sec-title">${t('tabMenu')}</h2><p class="lead">${t('menuLead')}</p>
+    <div class="chips">${cats.map(([k,l])=>`<button id="cat-${k}" data-cat="${k}" aria-pressed="${cat===k}">${t(l)}</button>`).join('')}</div>
+    <div class="list">${items.map(card).join('')}</div>${cat==='home'?'':freeBox()}
+    <p class="note">${t('iconNote')}</p>`;
+}
+function vEat(){
+  return `<h2 class="sec-title">${t('tabEat')}</h2><p class="lead">${t('eatLead')}</p>
+    <ol class="steps">${[1,2,3,4].map(i=>`<li><div><b>${t('s'+i)}</b><span>${t('s'+i+'d')}</span></div></li>`).join('')}</ol>
+    <p class="note">${t('tip')}</p>${freeBox()}`;
+}
+function vOrder(){
+  return `<h2 class="sec-title">${t('tabOrder')}</h2><div class="info">${[1,2,3,4,5].map(i=>`<section><h3>${t('o'+i)}</h3><p>${t('o'+i+'d')}</p></section>`).join('')}</div>
+    <div class="duo"><img src="bag.jpg" alt=""><img src="kitbox.jpg" alt=""></div>`;
+}
+function vVisit(){
+  const q=encodeURIComponent('소문난의정부부대찌개 고대본점');
+  return `<h2 class="sec-title">${t('tabVisit')}</h2><div class="info">
+    <section><h3>${t('hours')}</h3><table>
+      <tr><td>${t('d1')}</td><td>10:00–20:00</td></tr><tr><td>${t('d2')}</td><td>10:00–16:00</td></tr>
+      <tr><td>${t('d3')}</td><td>${t('sun')}</td></tr></table><p class="lead">${t('noBreak')}</p></section>
+    <section><h3>${t('addr')}</h3><p>${t('addrEn')}</p>
+      <div class="addr"><code id="koaddr" lang="ko">서울시 동대문구 안암로 22길 5 1층</code><button id="copy-addr" data-copy="1">${t('copy')}</button></div>
+      <p><a href="https://map.naver.com/p/search/${q}" target="_blank" rel="noopener">${t('map')}</a></p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">${t('gmap')}</a></p></section>
+    <section><h3>${t('way')}</h3><p>${t('w1')}</p><p>${t('w2')}</p><p>${t('w3')}</p><p>${t('w4')}</p></section>
+    <section><h3>Instagram</h3><p><a href="https://www.instagram.com/buzzi_daehak" target="_blank" rel="noopener">@buzzi_daehak</a></p></section></div>`;
+}
+
+// "Show to staff" sheet
+let sheet=null;
+function openOrder(id){ sheet={type:'order',m:MENU.find(m=>m.id===id),q:1}; drawSheet() }
+function openRefill(){ sheet={type:'refill',sel:new Set(['밥'])}; drawSheet() }
+function drawSheet(){
+  const el=$('sheet'); if(!sheet){ el.hidden=true; el.innerHTML=''; return }
+  let inner;
+  if(sheet.type==='order'){
+    const unit=sheet.m.cat==='stew'?'인분':'개';
+    inner=`<p class="hint">${t('hint')}</p>
+      <div class="say" lang="ko"><div class="big">${sheet.m.ko}<br>${sheet.q}${unit} 주세요</div><div class="sub" lang="${lang}">${tr(sheet.m.n)} × ${sheet.q}</div></div>
+      <div class="qty"><button id="q-minus" data-q="-1" aria-label="−">−</button><output>${sheet.q}</output><button id="q-plus" data-q="1" aria-label="+">+</button></div>`;
+  }else{
+    const list=[...sheet.sel].join(', ');
+    inner=`<p class="hint">${t('hintRefill')}</p>
+      <div class="say" lang="ko"><div class="big">${list||'…'}<br>리필 부탁드려요</div></div>
+      <div class="pick">${REFILL.filter(r=>!r[2]).map(([k,ko])=>`<button data-pick="${ko}" aria-pressed="${sheet.sel.has(ko)}">${t(k)}</button>`).join('')}</div>`;
+  }
+  el.innerHTML=`<button class="close" id="sheet-close" data-close="1">${t('close')}</button>${inner}`;
+  el.hidden=false;
+}
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b) return; const d=b.dataset;
+  if(d.lang){ lang=d.lang; try{localStorage.setItem('lang',lang)}catch(e){} render(); drawSheet() }
+  else if(d.tab){ tab=d.tab; history.replaceState(null,'','#'+tab); render(); $('tabs').scrollIntoView({block:'start'}) }
+  else if(d.cat){ cat=d.cat; render() }
+  else if(d.order){ openOrder(+d.order) }
+  else if(d.refill){ openRefill() }
+  else if(d.close){ sheet=null; drawSheet() }
+  else if(d.q){ sheet.q=Math.max(1,Math.min(20,sheet.q+ +d.q)); drawSheet() }
+  else if(d.pick){ sheet.sel.has(d.pick)?sheet.sel.delete(d.pick):sheet.sel.add(d.pick); drawSheet() }
+  else if(d.copy){
+    const txt=$('koaddr').textContent;
+    const done=()=>{ b.textContent=t('copied') };
+    const fallback=()=>{ const r=document.createRange(); r.selectNodeContents($('koaddr')); const s=getSelection(); s.removeAllRanges(); s.addRange(r) };
+    try{ navigator.clipboard.writeText(txt).then(done,fallback) }catch(err){ fallback() }
+  }
+});
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&sheet){ sheet=null; drawSheet() } });
+render();
+</script>
+
+</body></html>
