@@ -9,8 +9,8 @@
 <link rel="icon" href="table.jpg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Restaurant",
- "name":"부찌대학 소문난의정부부대찌개 고대본점",
- "alternateName":["Buzzi Daehak","Somunnan Uijeongbu Budae-jjigae Korea University","부찌대학"],
+ "name":"소문난의정부부대찌개 고대점",
+ "alternateName":["소문난의정부부대찌개 고대본점","Buzzi Daehak","Somunnan Uijeongbu Budae-jjigae Korea University","부찌대학"],
  "description":"Budae-jjigae (Korean army stew) restaurant 2 minutes from Korea University main gate, Seoul. Vegetable broth, house-aged kimchi, free refills of rice, ramen and side dishes for dine-in. Since 2013.",
  "servesCuisine":["Korean","Budae-jjigae","Korean Army Stew"],
  "foundingDate":"2013",
@@ -18,9 +18,10 @@
  "address":{"@type":"PostalAddress","streetAddress":"안암로22길 5 1층","addressLocality":"동대문구","addressRegion":"서울","postalCode":"02841","addressCountry":"KR"},
  "telephone":"+82-2-925-3343",
  "openingHoursSpecification":[
-  {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"20:00"},
-  {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"16:00"}],
- "sameAs":["https://www.instagram.com/buzzi_daehak","https://blog.naver.com/buzzi_daehak"],
+  {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:30","closes":"20:00"},
+  {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:30","closes":"16:00"}],
+ "url":"https://www.buzzikf.com",
+ "sameAs":["https://www.instagram.com/buzzi_daehak","https://blog.naver.com/buzzi_daehak","https://smartstore.naver.com/kfbuzzi","https://menu.buzzi.kr/"],
  "hasMenu":{"@type":"Menu","hasMenuSection":{"@type":"MenuSection","name":"Budae-jjigae","hasMenuItem":[
   {"@type":"MenuItem","name":"Original Uijeongbu Budae-jjigae","offers":{"@type":"Offer","price":"12000","priceCurrency":"KRW"}},
   {"@type":"MenuItem","name":"Special Budae-jjigae","offers":{"@type":"Offer","price":"16000","priceCurrency":"KRW"}},
@@ -317,10 +318,10 @@ function vOrder(){
     <div class="duo"><img src="bag.jpg" alt=""><img src="kitbox.jpg" alt=""></div>`;
 }
 function vVisit(){
-  const q=encodeURIComponent('소문난의정부부대찌개 고대본점');
+  const q=encodeURIComponent('소문난의정부부대찌개 고대점');
   return `<h2 class="sec-title">${t('tabVisit')}</h2><div class="info">
     <section><h3>${t('hours')}</h3><table>
-      <tr><td>${t('d1')}</td><td>10:00–20:00</td></tr><tr><td>${t('d2')}</td><td>10:00–16:00</td></tr>
+      <tr><td>${t('d1')}</td><td>09:30–20:00</td></tr><tr><td>${t('d2')}</td><td>09:30–16:00</td></tr>
       <tr><td>${t('d3')}</td><td>${t('sun')}</td></tr></table><p class="lead">${t('noBreak')}</p></section>
     <section><h3>${t('addr')}</h3><p>${t('addrEn')}</p>
       <div class="addr"><code id="koaddr" lang="ko">서울시 동대문구 안암로 22길 5 1층</code><button id="copy-addr" data-copy="1">${t('copy')}</button></div>
